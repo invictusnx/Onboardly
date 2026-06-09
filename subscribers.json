@@ -1,0 +1,17 @@
+[
+  {
+    "email": "prodtest@onboardly.com",
+    "subscribedAt": "2026-06-09T16:33:03.137Z",
+    "source": "onboardly-landing"
+  },
+  {
+    "email": "browsertest@onboardly.com",
+    "subscribedAt": "2026-06-09T16:33:59.006Z",
+    "source": "onboardly-landing"
+  },
+  {
+    "email": "welcome@test.com",
+    "subscribedAt": "2026-06-09T16:36:12.068Z",
+    "source": "onboardly-landing"
+  }
+]

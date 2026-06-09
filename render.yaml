@@ -1,0 +1,22 @@
+# Render Blueprint — auto-configures the Onboardly landing page
+# Docs: https://render.com/docs/blueprint-spec
+
+services:
+  - type: web
+    name: onboardly
+    env: node
+    region: oregon
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: RESEND_API_KEY
+        sync: false
+      - key: FROM_EMAIL
+        value: Onboardly <hello@onboardly.com>
+      - key: APP_URL
+        value: https://onboardly.onrender.com
+      - key: ADMIN_KEY
+        sync: false
